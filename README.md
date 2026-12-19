@@ -78,13 +78,13 @@ Catalog with Mermaid flow designs and a CI sanitization gate for every workflow 
 <!-- OSS:START -->
 | Repository | Latest release | Stars | Last push |
 |---|---|---:|---|
-| [music-ai](https://github.com/srdanielalmeida/music-ai) | — | 0 | 2026-12-09 |
-| [geoai](https://github.com/srdanielalmeida/geoai) | — | 0 | 2026-12-09 |
-| [sumula-backend](https://github.com/srdanielalmeida/sumula-backend) | — | 0 | 2026-12-09 |
-| [prototipo-sumula](https://github.com/srdanielalmeida/prototipo-sumula) | — | 0 | 2026-12-09 |
-| [nexora-n8n-blueprints](https://github.com/srdanielalmeida/nexora-n8n-blueprints) | — | 0 | 2026-12-09 |
-| [nexora-geo-worker](https://github.com/srdanielalmeida/nexora-geo-worker) | — | 0 | 2026-12-09 |
-| [danielalmeida.org](https://github.com/srdanielalmeida/danielalmeida.org) | — | 0 | 2026-12-09 |
+| [music-ai](https://github.com/srdanielalmeida/music-ai) | [v0.2.0](https://github.com/srdanielalmeida/music-ai/releases/tag/v0.2.0) | 0 | 2026-12-19 |
+| [geoai](https://github.com/srdanielalmeida/geoai) | — | 0 | 2026-12-19 |
+| [sumula-backend](https://github.com/srdanielalmeida/sumula-backend) | — | 0 | 2026-12-19 |
+| [prototipo-sumula](https://github.com/srdanielalmeida/prototipo-sumula) | — | 0 | 2026-12-19 |
+| [nexora-n8n-blueprints](https://github.com/srdanielalmeida/nexora-n8n-blueprints) | — | 0 | 2026-12-19 |
+| [nexora-geo-worker](https://github.com/srdanielalmeida/nexora-geo-worker) | — | 0 | 2026-12-19 |
+| [danielalmeida.org](https://github.com/srdanielalmeida/danielalmeida.org) | — | 0 | 2026-12-19 |
 <!-- OSS:END -->
 
 <sub>Table refreshed daily by [a workflow](.github/workflows/update-profile.yml) using only the GitHub REST API and the built-in `GITHUB_TOKEN`.</sub>
